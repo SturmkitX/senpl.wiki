@@ -4,4 +4,4 @@ The aim of this project is to create a programming environment where someone who
 But why this and not just learn a programming language?
 A programming language helps you transform your ideas into a computer program. But what if you're new to the programming world and don't know how to tackle a simple problem? Many people get scared then and just quit learning a programming language. This "mini programming language" serves to help someone learn how to think, which may boost self-confidence and increase the chances of pursuing a certain language.
 
-______(This page should be rewritten. I was pretty tired while writing it, and I'm not a very good writer anyways)______
+_(This page should be rewritten. I was pretty tired while writing it, and I'm not a very good writer anyways)_
